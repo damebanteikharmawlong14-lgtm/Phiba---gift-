@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gift 💕 | My Dearest Tomato</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fff0f6;color:#5b3042;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 15% 10%,#fff 0 7%,transparent 25%),radial-gradient(circle at 90% 35%,#ffe1ee 0 9%,transparent 28%);z-index:-3}
+.scene{min-height:100vh;padding:28px 14px 70px;position:relative}
+.panda{position:fixed;z-index:-1;opacity:.28;filter:saturate(.9);pointer-events:none;max-width:30vw;max-height:24vh;object-fit:contain}
+.p1{left:1%;top:7%;transform:rotate(-5deg)}
+.p2{right:0;top:34%;transform:rotate(5deg)}
+.p3{left:0;bottom:4%;transform:rotate(-4deg)}
+.card{max-width:760px;margin:0 auto;background:rgba(255,248,251,.93);border:3px solid #ffd1e2;border-radius:30px;padding:24px 20px;box-shadow:0 20px 70px rgba(154,49,91,.18)}
+.top{text-align:center;font-size:21px;letter-spacing:2px}
+h1{text-align:center;color:#d52f79;font-size:38px;margin:10px 0 4px}
+.from{text-align:center;color:#8f526b;margin-bottom:22px}
+.letter{font-family:Georgia,serif;font-size:18px;line-height:1.8}
+.letter p{margin:0 0 20px}
+.music{display:block;margin:26px auto 6px;border:0;border-radius:999px;padding:14px 24px;background:#f47d9e;color:white;font-weight:bold;font-size:16px;box-shadow:0 7px 0 #d95078;cursor:pointer}
+.hint{text-align:center;color:#9a7180;font-size:13px}
+.float{position:fixed;bottom:-30px;z-index:5;animation:rise 7s linear forwards;pointer-events:none}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:600px){h1{font-size:31px}.letter{font-size:17px}.panda{max-width:38vw;max-height:19vh;opacity:.2}}
+</style>
+</head>
+<body>
+<img class="panda p1" src="panda1.png" alt="">
+<img class="panda p2" src="panda2.png" alt="">
+<img class="panda p3" src="panda3.jpg" alt="">
+<div class="scene">
+  <div class="card">
+    <div class="top">💕💕💕💕💕💕💕💕💕💕💕💕</div>
+    <h1>Gift 💗</h1>
+    <div class="from">From Dame ugrrrrr 💗 &nbsp; • &nbsp; To Phiba ❤️</div>
+    <div class="letter"><p>My Dearest Tomato👻🫦,</p>
+<p>Phiba ❤️</p>
+<p>Sometimes I really don’t know how to put my feelings into words because whenever it comes to you my heart has so much to say 🥹❤️ You have become such a special person to me and somehow even the smallest things about you can make my whole mood change. Just seeing your name pop up on my phone is enough to make me smile like an idiot 😭❤️</p>
+<p>I don’t know if you realise how precious you are to me but I hope one day you will. I love the way you are and I love all those little things that make you who you are. You don’t have to do anything special to make me care about you. Just being yourself is already enough for me 🥺❤️</p>
+<p>If I could give you one thing in this world I would give you the ability to see yourself through my eyes for just a moment so you could understand how beautiful and special you are to me. Maybe then you would finally understand why my heart feels so soft whenever it comes to you 🫶🏻❤️</p>
+<p>I just want you to know that whenever you feel tired or have a difficult day I hope you remember that there is someone who genuinely wishes to see you happy. I want to see you smile more often and I hope life gives you countless reasons to keep that beautiful smile on your face 🥹🌷</p>
+<p>You are one of those people who somehow became a beautiful part of my thoughts without even trying. And honestly Phiba I don’t want to stop caring about you because having you in my life feels really special to me ❤️</p>
+<p>So this morning I just wanted to leave a little piece of my heart here for you before your day begins 🥺❤️</p>
+<p>Good morning my sweetest Phiba 🌷☀️❤️ I hope today brings you happiness everywhere you go and I hope every place you step into gives you another reason to smile. Have a beautiful and grateful day ahead and please take care of yourself wherever you go. May happiness always follow you and may your days be filled with peace laughter and beautiful little moments 🥹❤️</p>
+<p>And if you ever wonder how much I care about you just remember this one thing…</p>
+<p>I love you sooooooo much Phiba ❤️🥹🫶🏻🌷</p>
+<p>With love, Dame ugrrrrr 💗</p></div>
+    <button class="music" id="play">🎵 Play “her” — JVKE</button>
+    <div class="hint">Tap to play your song 💕</div>
+    <audio id="song" src="her.mp3" preload="metadata"></audio>
+  </div>
+</div>
+<script>
+const audio=document.getElementById('song'),btn=document.getElementById('play');
+btn.onclick=()=>{if(audio.paused){audio.play();btn.textContent='⏸ Pause “her” — JVKE'}else{audio.pause();btn.textContent='🎵 Play “her” — JVKE'}};
+setInterval(()=>{let h=document.createElement('div');h.className='float';h.textContent=['💕','❤️','🌷','✨','🦋'][Math.floor(Math.random()*5)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*18)+'px';h.style.animationDuration=(5+Math.random()*4)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),9000)},700);
+</script>
+</body>
+</html>
